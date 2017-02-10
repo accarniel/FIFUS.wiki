@@ -1,0 +1,9 @@
+Welcome to the FIFUS wiki!
+
+Spatial Decision Support Systems have received increasing interest in geographical, political, and economical applications such as agricultural cultivation, disaster management, and industrial settlement. For instance, farmers want to know what the best farmland areas are to grow a specific crop, political decision makers want to know what the areas are that should be protected based on risk zones, and companies would like to know the best location to place a new production facility. In many cases, the spatial phenomena of interest have a vague and imprecise extent and can be adequately represented by fuzzy spatial objects such as fuzzy regions. 
+
+Here, we propose a general-purpose model named **Fuzzy Inference on Fuzzy Spatial Objects** (FIFUS) that incorporates fuzzy spatial objects into its inference strategy and supplies the user with recommendations,
+estimations, and predictions based on fuzzy inference rules and expert knowledge. It offers the
+following benefits: (i) it provides a formal way to model a SDSS problem, (ii) it incorporates an adequate representation of spatial fuzziness provided by fuzzy spatial objects into concepts of fuzzy inference systems by extending the fuzzy inference engine, and (iii) it is a general-purpose model which can be applied to many spatial applications.
+
+We demonstrate the applicability of FIFUS by the implementation of a hypothetical agricultural application. This application can be accessed [here](http://200.18.99.73:8080/FIFUSPrototype/). More details about the problem of this application and how use the implemented application are in the next sections.
