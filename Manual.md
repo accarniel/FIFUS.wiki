@@ -1,0 +1,5 @@
+The first screen of the application is shown in the following figure. 
+
+![First Image](http://tinypic.com?ref=2qjvb44" target="_blank"><img src="http://pasteboard.co/wMZpIClHi.png")
+
+It has 2 main components: (i) a frame with several options (left side) and (ii) a map (right side). In the frame, the user is able to select the layer to be visualized, draw an input geometry object to be inferred by the FIFUS and set the fuzzy inference method option as well as the defuzzification method to be used in the inference process. Note that the layers are the FSAs and thus, are composed by fuzzy spatial objects. Further, they are overlapped. However, the user can select which layer he/she wants to see (in the following figure the Texture is selected). Finally, note that the intersecting areas among the fuzzy spatial object (i.e., fuzzy regions) indicate transition areas.
